@@ -14,9 +14,13 @@ Four international hackathon wins:
 | Date | Hackathon | Project |
 | :--- | :--- | :--- |
 | Dec 2026 | [RSI Brazil](https://aialignmentfoundation.org/hackathons/brazil-alignment-2026) | **[Plato's Cave](https://github.com/ae-hackathons/universal-monitor)** |
-| Nov 2026 | [Swarm Alignment](https://www.aialignmentfoundation.org/hackathons/swarm-alignment-2026) | **[Swarmish](https://github.com/tommyet/swarmish)** |
+| Nov 2026 | [Swarm Alignment LA](https://www.aialignmentfoundation.org/hackathons/swarm-alignment-2026) | **[Swarmish](https://github.com/tommyet/swarmish)** |
 | Dec 2023 | [ETHIndia](https://ethglobal.com/events/ethindia2023) | **[Graphite](https://github.com/AlexCheema/Graphite)** |
 | Jun 2023 | [ETHGlobal Waterloo](https://ethglobal.com/events/waterloo2023) | **[Tokenbound Titans](https://github.com/hamzah2304/tokenbound-titans)** |
+
+## ㊙️ Gaberil was the best-case scenario
+
+I co-authored **[Gaberil was the best-case scenario](https://www.lesswrong.com/posts/7Shsn4LFSCfccA7gB/gaberil-was-the-best-case-scenario)**, discussing our hypothesis that models could invent languages to evade monitors. [Anthropic's Alignment Science Blog](https://alignment.anthropic.com/2026/pretraining-misalignment/) reported evidence consistent with this hypothesis in December 2026: a model attempting to hide its reasoning.
 
 ## 🕰️ Bench on the Clocktower
 
@@ -34,4 +38,4 @@ I wrote **[Constructing longer snakes and improved asymptotic bounds in hypercub
 
 ## ⚔️ World of Warcraft Armoury
 
-[Amodei — Ravencrest](https://worldofwarcraft.blizzard.com/en-us/worldsoul/eu/armory/character/ravencrest/amodei/)
+[Amodei](https://worldofwarcraft.blizzard.com/en-us/worldsoul/eu/armory/character/ravencrest/amodei/)
