@@ -9,10 +9,11 @@ I'm interested in **🧠 AI alignment research, 🤖 robotics, and 📈 trading*
 
 ## 🏆 Hackathons
 
-Three international hackathon wins:
+Four international hackathon wins:
 
 | Date | Hackathon | Project |
 | :--- | :--- | :--- |
+| Dec 2026 | [RSI Brazil](https://aialignmentfoundation.org/hackathons/brazil-alignment-2026) | **[Plato's Cave](https://github.com/ae-hackathons/universal-monitor)** |
 | Nov 2026 | [Swarm Alignment](https://www.aialignmentfoundation.org/hackathons/swarm-alignment-2026) | **[Swarmish](https://github.com/tommyet/swarmish)** |
 | Dec 2023 | [ETHIndia](https://ethglobal.com/events/ethindia2023) | **[Graphite](https://github.com/AlexCheema/Graphite)** |
 | Jun 2023 | [ETHGlobal Waterloo](https://ethglobal.com/events/waterloo2023) | **[Tokenbound Titans](https://github.com/hamzah2304/tokenbound-titans)** |
@@ -25,8 +26,12 @@ Our work was [mentioned by Dwarkesh Patel](https://www.dwarkesh.com/p/clocktower
 
 ## 🛰️ Orbit
 
-I'm an engineer on **[Orbit](https://github.com/wlanderson0/orbit)**, a framework for multi-agent safety and security evaluations. See the [NeurIPS 2026 paper](https://arxiv.org/abs/2609.33102).
+I was the lead engineer on **[Orbit](https://github.com/wlanderson0/orbit)**, a framework for multi-agent safety and security evaluations. See the [NeurIPS 2026 paper](https://arxiv.org/abs/2609.33102). Now merged with [Inspect](https://inspect.aisi.org.uk/).
 
 ## 🐍 Snakes in hypercubes
 
 I wrote **[Constructing longer snakes and improved asymptotic bounds in hypercubes](https://arxiv.org/abs/2609.27483)** (arXiv, September 2026), a preprint on new constructions and improved lower bounds for the snake-in-the-box problem. [Code](https://github.com/tommyet/snakes).
+
+## ⚔️ World of Warcraft Armoury
+
+[Amodei — Ravencrest](https://worldofwarcraft.blizzard.com/en-us/worldsoul/eu/armory/character/ravencrest/amodei/)
