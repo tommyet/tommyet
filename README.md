@@ -30,7 +30,7 @@ I co-authored **[Gaberil was the best-case scenario](https://www.lesswrong.com/p
 
 ## 🛰️ Orbit
 
-I was the lead engineer on **[Orbit](https://github.com/wlanderson0/orbit)**, a framework for multi-agent safety and security evaluations. See the [NeurIPS 2026 paper](https://arxiv.org/abs/2609.33102). Now merged with [Inspect](https://inspect.aisi.org.uk/).
+I was the lead engineer on **[Orbit](https://github.com/wlanderson0/orbit)**, a framework for multi-agent safety and security evaluations. See the [NeurIPS 2026 paper](https://neurips.cc/virtual/2026/loc/paris/poster/139033). Now merged with [Inspect](https://inspect.aisi.org.uk/).
 
 ## 🐍 Snakes in hypercubes
 
