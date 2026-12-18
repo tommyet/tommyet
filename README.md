@@ -32,6 +32,10 @@ I co-authored **[Gaberil was the best-case scenario](https://www.lesswrong.com/p
 
 I was the lead engineer on **[Orbit](https://github.com/wlanderson0/orbit)**, a framework for multi-agent safety and security evaluations. See the [NeurIPS 2026 paper](https://neurips.cc/virtual/2026/loc/paris/poster/139033). Now merged with [Inspect](https://inspect.aisi.org.uk/).
 
+## 🤖 Robocurve
+
+I contributed robot-manipulation tasks, simulations, and scoring tools to **[Robocurve’s benchmark](https://github.com/robocurve/benchmark-tasks)**. Our **[Peg a towel onto a clothesline](https://robocurve.org/blog/open-benchmark-preview/#clothesline)** task was one of four featured in its December 2026 preview, including a real-world robot demonstration.
+
 ## 🐍 Snakes in hypercubes
 
 I wrote **[Constructing longer snakes and improved asymptotic bounds in hypercubes](https://arxiv.org/abs/2609.27483)** (September 2026), a preprint on new constructions and improved lower bounds for the snake-in-the-box problem.
