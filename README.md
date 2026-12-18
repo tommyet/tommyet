@@ -34,7 +34,7 @@ I was the lead engineer on **[Orbit](https://github.com/wlanderson0/orbit)**, a 
 
 ## 🐍 Snakes in hypercubes
 
-I wrote **[Constructing longer snakes and improved asymptotic bounds in hypercubes](https://arxiv.org/abs/2609.27483)** (arXiv, September 2026), a preprint on new constructions and improved lower bounds for the snake-in-the-box problem.
+I wrote **[Constructing longer snakes and improved asymptotic bounds in hypercubes](https://arxiv.org/abs/2609.27483)** (September 2026), a preprint on new constructions and improved lower bounds for the snake-in-the-box problem.
 
 ## ⚔️ World of Warcraft Armoury
 
